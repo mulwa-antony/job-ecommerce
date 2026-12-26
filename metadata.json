@@ -1,0 +1,6 @@
+{
+  "name": "Veld Structures",
+  "description": "Minimalist safari hats storefront with real-time inventory, category management, and order processing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,218 @@
+{
+  "categories": [
+    {
+      "id": "cat-927af90a",
+      "name": "Belt",
+      "slug": "belt",
+      "description": "random",
+      "sortOrder": 1,
+      "createdAt": "2026-12-26T06:44:45.701Z",
+      "updatedAt": "2026-12-26T06:44:45.701Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "hat-afdd8663",
+      "slug": "green-belt",
+      "sku": "HGSCGHCAS",
+      "name": "green belt",
+      "categoryId": "cat-927af90a",
+      "price": 200,
+      "stock": 10,
+      "shortDescription": "short summatry",
+      "description": "descriptiondfvjksjdbhvwsd'vksmdovpsd",
+      "brimCm": 8,
+      "weightGrams": 165,
+      "upfRating": "UPF 50+",
+      "sizes": "S / M / L / XL",
+      "materials": "12oz cotton canvas, brass eyelets, saddle leather band",
+      "colorway": "Sand",
+      "imageUrl": "/src/assets/images/hat_wide_brim_1798266835108.jpg",
+      "featured": true,
+      "createdAt": "2026-12-26T06:45:57.127Z",
+      "updatedAt": "2026-12-26T06:46:55.247Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord-5c91350d",
+      "orderNumber": "VH-1045",
+      "customerName": "Antony Mulwa",
+      "customerEmail": "mulw.antonio@gmail.com",
+      "customerPhone": "3313654153548",
+      "shippingAddress": "karen",
+      "city": "nairobi",
+      "country": "Kenya",
+      "postalCode": "00100",
+      "notes": "",
+      "items": [
+        {
+          "productId": "hat-afdd8663",
+          "sku": "HGSCGHCAS",
+          "name": "green belt",
+          "unitPrice": 200,
+          "quantity": 5,
+          "lineTotal": 1000,
+          "imageUrl": "/src/assets/images/hat_wide_brim_1798266835108.jpg"
+        }
+      ],
+      "subtotal": 1000,
+      "shippingFee": 0,
+      "total": 1000,
+      "status": "confirmed",
+      "trackingNumber": "",
+      "adminNotes": "",
+      "restocked": false,
+      "createdAt": "2026-12-26T06:46:55.247Z",
+      "updatedAt": "2026-12-26T06:48:28.020Z"
+    },
+    {
+      "id": "ord-645f0b15",
+      "orderNumber": "VH-1044",
+      "customerName": "Antony Mulwa",
+      "customerEmail": "mulw.antonio@gmail.com",
+      "customerPhone": "545454211",
+      "shippingAddress": "karen",
+      "city": "nairobi",
+      "country": "Kenya",
+      "postalCode": "00100",
+      "notes": "",
+      "items": [
+        {
+          "productId": "hat-okavango-02",
+          "sku": "VH-BN-02",
+          "name": "Okavango Waxed Boonie",
+          "unitPrice": 94,
+          "quantity": 1,
+          "lineTotal": 94,
+          "imageUrl": "/src/assets/images/hat_canvas_boonie_1798266835269.jpg"
+        },
+        {
+          "productId": "hat-kalahari-01",
+          "sku": "VH-WB-01",
+          "name": "Kalahari Canvas Wide-Brim",
+          "unitPrice": 118,
+          "quantity": 2,
+          "lineTotal": 236,
+          "imageUrl": "/src/assets/images/hat_wide_brim_1798266835108.jpg"
+        }
+      ],
+      "subtotal": 330,
+      "shippingFee": 0,
+      "total": 330,
+      "status": "confirmed",
+      "trackingNumber": "",
+      "adminNotes": "",
+      "restocked": false,
+      "createdAt": "2026-12-26T06:42:12.193Z",
+      "updatedAt": "2026-12-26T06:43:23.217Z"
+    },
+    {
+      "id": "ord-1001",
+      "orderNumber": "VH-1041",
+      "customerName": "Amara Okafor",
+      "customerEmail": "amara@riftvalleyretreats.example",
+      "customerPhone": "+254 711 402 890",
+      "shippingAddress": "14 Ngong Ridge Road",
+      "city": "Nairobi",
+      "country": "Kenya",
+      "postalCode": "00502",
+      "notes": "Please include size M sizing tape insert.",
+      "items": [
+        {
+          "productId": "hat-kalahari-01",
+          "sku": "VH-WB-01",
+          "name": "Kalahari Canvas Wide-Brim",
+          "unitPrice": 118,
+          "quantity": 1,
+          "lineTotal": 118,
+          "imageUrl": "/src/assets/images/hat_wide_brim_1798266835108.jpg"
+        }
+      ],
+      "subtotal": 118,
+      "shippingFee": 12,
+      "total": 130,
+      "status": "confirmed",
+      "trackingNumber": "",
+      "adminNotes": "Payment cleared. Queued for afternoon dispatch.",
+      "restocked": false,
+      "createdAt": "2026-12-20T14:22:00.000Z",
+      "updatedAt": "2026-12-21T08:10:00.000Z"
+    },
+    {
+      "id": "ord-1002",
+      "orderNumber": "VH-1042",
+      "customerName": "Henrik Lindholm",
+      "customerEmail": "h.lindholm@nordicfield.example",
+      "customerPhone": "+46 8 555 2104",
+      "shippingAddress": "8 Skeppsbron Quay",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "postalCode": "111 30",
+      "notes": "Gift box preferred with dust bag.",
+      "items": [
+        {
+          "productId": "hat-okavango-02",
+          "sku": "VH-BN-02",
+          "name": "Okavango Waxed Boonie",
+          "unitPrice": 94,
+          "quantity": 1,
+          "lineTotal": 94,
+          "imageUrl": "/src/assets/images/hat_canvas_boonie_1798266835269.jpg"
+        },
+        {
+          "productId": "hat-samburu-04",
+          "sku": "VH-PB-04",
+          "name": "Samburu Packable Bush Hat",
+          "unitPrice": 88,
+          "quantity": 1,
+          "lineTotal": 88,
+          "imageUrl": "/src/assets/images/hat_packable_bush_1798266837137.jpg"
+        }
+      ],
+      "subtotal": 182,
+      "shippingFee": 0,
+      "total": 182,
+      "status": "in_production",
+      "trackingNumber": "VLD-EXP-88412",
+      "adminNotes": "Packed in rigid travel box with cotton dust bag.",
+      "restocked": false,
+      "createdAt": "2026-12-22T11:05:00.000Z",
+      "updatedAt": "2026-12-23T16:40:00.000Z"
+    },
+    {
+      "id": "ord-1003",
+      "orderNumber": "VH-1043",
+      "customerName": "Clara Wanjiku",
+      "customerEmail": "clara@riftatelier.example",
+      "customerPhone": "+254 722 555 0148",
+      "shippingAddress": "22 Riverside Drive",
+      "city": "Nairobi",
+      "country": "Kenya",
+      "postalCode": "00100",
+      "notes": "Leave at reception desk.",
+      "items": [
+        {
+          "productId": "hat-namib-03",
+          "sku": "VH-LN-03",
+          "name": "Namib Linen Explorer",
+          "unitPrice": 128,
+          "quantity": 1,
+          "lineTotal": 128,
+          "imageUrl": "/src/assets/images/hat_linen_explorer_1798266837033.jpg"
+        }
+      ],
+      "subtotal": 128,
+      "shippingFee": 12,
+      "total": 140,
+      "status": "pending",
+      "trackingNumber": "",
+      "adminNotes": "",
+      "restocked": false,
+      "createdAt": "2026-12-24T17:15:00.000Z",
+      "updatedAt": "2026-12-24T17:15:00.000Z"
+    }
+  ],
+  "nextOrderSequence": 1046,
+  "adminPasswordHash": null
+}
